@@ -1,5 +1,5 @@
-Changes in this build
+== 2.3.260718 (2026-11-18) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- refreshed installer manifest
+- fixed race in shutdown path
+- better subtitle handling
