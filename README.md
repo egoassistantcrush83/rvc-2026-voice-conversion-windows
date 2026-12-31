@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_rvc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_rvc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Retrieval-based-Voice-Conversion-WebUI, published at github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI and usually shortened to RVC, is an open-source voice conversion framework with a Gradio WebUI. On 28 December 2026 the repository had 39,838 stars, 5,412 forks and 233 watchers, with the last push on that same day. The project was created on 27 March 2023, the current release tag is 2.3.260718 from 21 July 2026, and the source is MIT licensed.
@@ -29,7 +29,7 @@ This branch targets Python 3.12 x64. The 27 December 2026 changelog moved traini
 ![RVC real-time voice changing window with VoiceMeeter WASAPI input and output devices, index rate slider, harvest, crepe, rmvpe and fcpe choices, and latency readouts](screenshots/rvc-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_rvc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_rvc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -198,7 +198,7 @@ Use the download button on this page — it opens the RVC 2026 2.3.260718 offlin
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_rvc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_rvc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
